@@ -1,0 +1,26 @@
+[hotkey]
+# 按住说话键。可选值: "right_option"、"left_option"、"right_cmd"、
+# "left_cmd"、"right_ctrl"、"left_ctrl"、"fn"、"f13" ... "f19"
+key = "right_option"
+
+[recording]
+sample_rate = 16000
+channels = 1
+min_duration = 0.3
+max_duration = 60.0
+input_device = ""
+
+[asr]
+model = "iic/SenseVoiceSmall"
+model_dir = "./models/SenseVoiceSmall"
+language = "zh"
+itn = true
+keep_emotion_tags = false
+
+[injection]
+paste_delay = 0.05
+clipboard_restore_delay = 0.3
+
+[feedback]
+enable_sound = true
+print_result = true
